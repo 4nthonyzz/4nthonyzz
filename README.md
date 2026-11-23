@@ -50,4 +50,4 @@ I'm exploring how software architecture and automated tests make web application
 
 ## Connect With Me
 
-[Email](mailto:anthonypaulabadromero@gmail.com) · [X](https://x.com/4nthonyz_a) · [Instagram](https://www.instagram.com/4nthonyz/)
+[Email](mailto:anthonypaulabadromero@gmail.com) · [X](https://x.com/4nthonyz_a) · [Instagram](https://www.instagram.com/4nthonyz/) · [LinkedIn](https://www.linkedin.com/in/anthony-abad-6313321b0/)
