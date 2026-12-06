@@ -5,10 +5,10 @@
 <p align="center">Web Development · Interactive 3D Experiences · Software Quality</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/anthony-abad-6313321b0/">LinkedIn</a> ·
-  <a href="mailto:anthonypaulabadromero@gmail.com">Email</a> ·
-  <a href="https://x.com/4nthonyz_a">X</a> ·
-  <a href="https://www.instagram.com/4nthonyz/">Instagram</a>
+  <a href="https://www.linkedin.com/in/anthony-abad-6313321b0/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0zIDloNHYxMkgzek01IDJhMi4zIDIuMyAwIDEgMCAwIDQuNkEyLjMgMi4zIDAgMCAwIDUgMnpNMTAgOWg0djEuNmMxLTEuMyAyLjMtMiA0LjEtMiAzIDAgNC45IDIgNC45IDUuNVYyMWgtNHYtNi4yYzAtMS44LS44LTIuOC0yLjMtMi44LTEuNiAwLTIuNyAxLjEtMi43IDIuOFYyMWgtNHoiLz48L3N2Zz4%3D&amp;logoColor=white" alt="LinkedIn" height="32"></a>
+  <a href="mailto:anthonypaulabadromero@gmail.com"><img src="https://img.shields.io/badge/Email-C43C35?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" height="32"></a>
+  <a href="https://www.instagram.com/4nthonyz/"><img src="https://img.shields.io/badge/Instagram-C13584?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram" height="32"></a>
+  <a href="https://x.com/4nthonyz_a"><img src="https://img.shields.io/badge/Follow-24292F?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="Follow" height="32"></a>
 </p>
 
 ## About Me
@@ -29,13 +29,17 @@ I enjoy turning ideas into functional software, solving technical challenges, an
 
 <a href="https://github.com/4nthonyzz/the-lost-memory-club"><img src="https://raw.githubusercontent.com/4nthonyzz/the-lost-memory-club/1a35ad686bb6ccecd709520f6e128a1c3e9db5ce/docs/assets/cover.png" alt="The Lost Memory Club retro-horror concept artwork" width="520"></a>
 
+<p>
+  <a href="https://4nthonyzz.github.io/the-lost-memory-club/"><img src="https://img.shields.io/badge/Play%20Online-2563EB?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white" alt="Play Online" height="32"></a>
+  <a href="https://www.youtube.com/watch?v=IyqZGU2VJ-I"><img src="https://img.shields.io/badge/Watch%20Demo-CC0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="Watch Demo" height="32"></a>
+  <a href="https://github.com/4nthonyzz/the-lost-memory-club"><img src="https://img.shields.io/badge/Source%20Code-475569?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source Code" height="32"></a>
+</p>
+
 A browser-based, first-person psychological horror game set in a 1990s video rental archive. It combines 3D exploration, playable retro arcade games, VHS restoration, interactive clues, and multiple narrative endings.
 
 The team developed a bilingual experience with procedural assets, modular architecture, spec-driven development using Kiro, and automated testing through GitHub Actions.
 
 **Stack** — TypeScript, React, Three.js, React Three Fiber, Vite, Vitest, Web Audio API, Kiro.
-
-[![Play the Game](https://img.shields.io/badge/Play%20the%20Game-238636?style=for-the-badge&logo=github&logoColor=white)](https://4nthonyzz.github.io/the-lost-memory-club/) [![Watch Demo](https://img.shields.io/badge/Watch%20Demo-CC0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=IyqZGU2VJ-I) [![Source Code](https://img.shields.io/badge/Source%20Code-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/4nthonyzz/the-lost-memory-club)
 
 ### [MISSIONFORGE — SELENE-7](https://github.com/4nthonyzz/missionforge-espoch)
 
@@ -43,11 +47,14 @@ The team developed a bilingual experience with procedural assets, modular archit
 
 <a href="https://github.com/4nthonyzz/missionforge-espoch"><img src="https://raw.githubusercontent.com/4nthonyzz/missionforge-espoch/d3f3b6ec1ee969504d70d9ff3fb03cbdf875dfeb/assets/missionforge_selene7_github_banner.png" alt="SELENE-7 game cover showing an astronaut and lander on the lunar surface" width="520"></a>
 
+<p>
+  <a href="https://github.com/4nthonyzz/missionforge-espoch#getting-started"><img src="https://img.shields.io/badge/Play%20Locally-7C3AED?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white" alt="Play Locally" height="32"></a>
+  <a href="https://github.com/4nthonyzz/missionforge-espoch"><img src="https://img.shields.io/badge/Source%20Code-475569?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source Code" height="32"></a>
+</p>
+
 An educational space mission simulator featuring spacecraft design, interactive launches, 3D exploration, resource management, and lunar science tasks. Ideas from this individual prototype informed the team's separate final submission, which placed third in Riobamba.
 
 **Stack** — JavaScript, HTML5, CSS3, Three.js, WebGL, Node.js.
-
-[![Play Locally](https://img.shields.io/badge/Play%20Locally-238636?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://github.com/4nthonyzz/missionforge-espoch#getting-started) [![Source Code](https://img.shields.io/badge/Source%20Code-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/4nthonyzz/missionforge-espoch)
 
 ### [Sistema de Citas Médicas](https://github.com/4nthonyzz/citas-medicas-xampp)
 
@@ -55,11 +62,15 @@ An educational space mission simulator featuring spacecraft design, interactive 
 
 <a href="https://github.com/4nthonyzz/citas-medicas-xampp"><img src="https://raw.githubusercontent.com/4nthonyzz/citas-medicas-xampp/main/docs/assets/reagendar-cita.jpg" alt="Hospital management application showing appointment rescheduling and doctor availability" width="520"></a>
 
+<p>
+  <a href="https://github.com/4nthonyzz/citas-medicas-xampp#instalaci%C3%B3n-local"><img src="https://img.shields.io/badge/Run%20Locally-7C3AED?style=for-the-badge&amp;logo=xampp&amp;logoColor=white" alt="Run Locally" height="32"></a>
+  <a href="https://github.com/4nthonyzz/citas-medicas-xampp#capturas-de-la-aplicaci%C3%B3n"><img src="https://img.shields.io/badge/Screenshots-0D9488?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Screenshots" height="32"></a>
+  <a href="https://github.com/4nthonyzz/citas-medicas-xampp"><img src="https://img.shields.io/badge/Source%20Code-475569?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source Code" height="32"></a>
+</p>
+
 A role-based hospital management application for administrators, doctors, and patients. Features include appointment scheduling, rescheduling, availability checks, cancellation, clinical history, follow-up appointments, and PDF reports. The updated local version also includes transactional rescheduling and scheduling-conflict checks; these changes must be synchronized to the public repository.
 
 **Stack** — PHP, MySQL/MariaDB, MySQLi, HTML5, CSS3, JavaScript, Bootstrap, Chart.js, FPDF, XAMPP.
-
-[![Run Locally](https://img.shields.io/badge/Run%20Locally-238636?style=for-the-badge&logo=xampp&logoColor=white)](https://github.com/4nthonyzz/citas-medicas-xampp#instalaci%C3%B3n-local) [![Source Code](https://img.shields.io/badge/Source%20Code-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/4nthonyzz/citas-medicas-xampp)
 
 ### [Optimización de Rutas — Supermercado](https://github.com/4nthonyzz/Proyecto_Supermercado)
 
@@ -67,7 +78,9 @@ A C++ project that models a supermarket in Riobamba as a weighted graph, using D
 
 **Stack** — C++, weighted graphs, Code::Blocks.
 
-[![Source Code](https://img.shields.io/badge/Source%20Code-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/4nthonyzz/Proyecto_Supermercado)
+<p>
+  <a href="https://github.com/4nthonyzz/Proyecto_Supermercado"><img src="https://img.shields.io/badge/Source%20Code-475569?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source Code" height="32"></a>
+</p>
 
 ## Tech Stack
 
